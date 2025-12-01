@@ -14,6 +14,10 @@ Prior to my time at Stanford, I completed masters' degrees in the [Leaders for G
 
 
 ## Publications
+[LFM2 Technical Report](https://arxiv.org/abs/2511.23404) \
+Liquid AI (author's listed alphabetically): Alexander Amini, Anna Banaszak, Harold Benoit, Arthur Böök, Tarek Dakhran, Song Duong, Alfred Eng, Fernando Fernandes, Marc Härkönen, Anne Harrington, Ramin Hasani, Saniya Karwa, Yuri Khrustalev, Maxime Labonne, Mathias Lechner, Valentine Lechner, Simon Lee, Zetian Li, Noel Loo, Jacob Marks, Edoardo Mosca, Samuel J. Paech, Paul Pak, Rom N. Parnichkun, Alex Quach, Ryan Rogers, Daniela Rus, Nayan Saxena, Bettina Schlager, Tim Seyde, **Jimmy T.H. Smith**, Aditya Tadimeti, Neehal Tumma. \
+November 2025.
+
 [Birdie: Advancing State Space Models with Reward-Driven Objectives and Curricula](https://arxiv.org/abs/2411.01030) \
 Sam Blouir, **Jimmy T.H. Smith**, Antonios Anastasopoulos, Amarda Shehu. \
 Conference on Empirical Methods in Natural Language Processing (**EMNLP**) 2024.
