@@ -14,6 +14,11 @@ Prior to my time at Stanford, I completed masters' degrees in the [Leaders for G
 
 
 ## Publications
+[LFM3 Technical Report](https://arxiv.org/abs/2612.00514) \
+Liquid AI (authors listed alphabetically): Mayank Agarwal, Rouzbeh Amin Tafreshi, Alexander Amini, Ishwarya Ananthabhotla, Farris Atif, Mihir Bafna, David Berrios, Samuel J. Broughton, Jonathan Buchanan, Aldo Gael Carranza, Tanush Chopra, Tarek Dakhran, Song Duong, Alfred Eng, Fernando Fernandes Neto, Sinoué Gad, Akhilesh Deepak Gotmare, Marc Härkönen, Ramin Hasani, Brandon Huang, Saniya Karwa, Calder Katyal, Yuri Khrustalev, Yongmin Kim, Maxime Labonne, Aurélien Lac, Mathias Lechner, Simon Sanghyuk Lee, Zetian Li, Jens Lücke, Karthik Macherla, Anthony Maltsev, Piotr Mazurek, Leonie Monigatti, Edoardo Mosca, Tyler Murray, Khoi Nguyen, Paul Pak, Rom N. Parnichkun, Anna Piunova, Nathan Ranchin, Bettina Schlager, Sina J. Semnani, Tim Seyde, Alay Shah, Ryan Shubert, Satyen Singh, **Jimmy T.H. Smith**, Samuel Stevens, Aditya Tadimeti, Masao Taketani, Sergei Tilga, Liren Tu, Raahul Vignesh, Jiahui Wang, Kyle Bruce Wheeler, Paul Willot, Changyi Yang, Tianshu Yu, Alex Yuan, Hongkuan Zhang.\
+November 2026.
+
+
 [In-Place Tokenizer Expansion for Pre-trained LLMs](https://arxiv.org/abs/2607.15232) \
 **Jimmy T.H. Smith**, Tarek Dakhran, Alberto Cabrera, Simon S. Lee, Paul Pak, Aditya Tadimeti, Tim Seyde, Maxime Labonne, Alexander Amini, Mathias Lechner. \
 July 2026.
